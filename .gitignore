@@ -1,0 +1,20 @@
+# Only the files of this project are tracked. The RPG Maker MZ core scripts and
+# assets in the same folder may not be published on their own.
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/package.json
+!/package-lock.json
+!/tools/
+!/test/
+!/js/
+/js/*
+!/js/libs/
+/js/libs/*
+!/js/libs/pixi.js
+!/js/libs/pixi.LICENSE.txt
+!/js/plugins/
+/js/plugins/*
+!/js/plugins/PixiV8.js

@@ -1,0 +1,16 @@
+{
+  "name": "rpg-maker-mz-pixijs-v8",
+  "version": "1.0.0",
+  "description": "Runs RPG Maker MZ on PixiJS 8.",
+  "license": "MPL-2.0",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build-pixi.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@babel/core": "8.1.9",
+    "@babel/plugin-transform-classes": "8.1.8",
+    "pixi.js": "8.24.0"
+  }
+}
