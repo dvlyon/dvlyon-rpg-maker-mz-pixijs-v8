@@ -705,6 +705,8 @@
         }
         win._pixiMaskKey = key;
         if (!key) {
+            // PixiJS displays the graphics again when it is not a mask.
+            win._pixiMask.clear();
             win.mask = null;
             return;
         }
